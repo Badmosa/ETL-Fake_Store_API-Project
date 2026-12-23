@@ -46,7 +46,7 @@ Create an empty PostgreSQL database named `fake_store_db`.
 
 **4. Add your password**
 
-Create a `.env` file one folder above `Load.py` (the parent directory) containing:
+Create a `.env` file in the main project folder, next to the `ETL` folder, containing:
 
 ```
 PG_PASSWORD=your_postgres_password
@@ -58,6 +58,8 @@ In `Load.py`, the defaults are user `postgres`, host `localhost`, port `2665`. C
 
 **6. Run it**
 
+From the main project folder:
+
 ```bash
 cd ETL
 python Main.py
@@ -68,10 +70,16 @@ You should see progress messages for each stage, ending with `ETL pipeline compl
 ## Project structure
 
 ```
-├── Extract.py
-├── Transform.py
-├── Load.py
-└── Main.py
+├── ETL/
+│   ├── Extract.py
+│   ├── Transform.py
+│   ├── Load.py
+│   ├── Main.py
+│   └── README.md
+├── .env              # you create this, it is not committed
+├── .gitignore
+├── structure.png
+└── README.md
 ```
 
 ## Possible improvements
