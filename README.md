@@ -61,6 +61,7 @@ In `Load.py`, the defaults are user `postgres`, host `localhost`, port `2665`. C
 **6. Run it**
 
 ```bash
+cd ETL
 python Main.py
 ```
 
